@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Student Resource Hub</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0f172a,#1e293b,#111827);
+min-height:100vh;
+color:white;
+padding:40px 20px;
+}
+
+.container{
+max-width:1300px;
+margin:auto;
+}
+
+header{
+text-align:center;
+margin-bottom:50px;
+}
+
+header h1{
+font-size:3rem;
+background:linear-gradient(90deg,#38bdf8,#818cf8);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+margin-bottom:10px;
+}
+
+header p{
+color:#cbd5e1;
+}
+
+.stats{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+margin-bottom:40px;
+}
+
+.stat{
+background:rgba(255,255,255,.05);
+padding:20px;
+border-radius:16px;
+backdrop-filter:blur(10px);
+min-width:180px;
+text-align:center;
+}
+
+.stat h2{
+color:#38bdf8;
+}
+
+.search-box{
+display:flex;
+justify-content:center;
+margin-bottom:40px;
+}
+
+.search-box input{
+width:100%;
+max-width:700px;
+padding:16px;
+border:none;
+outline:none;
+border-radius:15px;
+background:rgba(255,255,255,.08);
+color:white;
+font-size:1rem;
+backdrop-filter:blur(15px);
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:25px;
+}
+
+.card{
+background:rgba(255,255,255,.06);
+border:1px solid rgba(255,255,255,.08);
+padding:25px;
+border-radius:20px;
+backdrop-filter:blur(15px);
+transition:.35s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 15px 35px rgba(56,189,248,.25);
+border-color:#38bdf8;
+}
+
+.tag{
+display:inline-block;
+padding:6px 12px;
+border-radius:30px;
+background:#2563eb;
+font-size:.75rem;
+margin-bottom:15px;
+}
+
+.card h3{
+margin-bottom:12px;
+}
+
+.card p{
+color:#cbd5e1;
+font-size:.95rem;
+line-height:1.6;
+}
+
+.owner{
+margin-top:15px;
+padding:12px;
+background:rgba(255,255,255,.05);
+border-radius:10px;
+font-size:.9rem;
+}
+
+.btn{
+display:inline-block;
+margin-top:18px;
+text-decoration:none;
+padding:12px 20px;
+border-radius:10px;
+background:linear-gradient(90deg,#38bdf8,#818cf8);
+color:white;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+.section-title{
+margin-top:70px;
+margin-bottom:25px;
+font-size:2rem;
+text-align:center;
+}
+
+.credits{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+
+.credit-item{
+background:rgba(255,255,255,.05);
+padding:20px;
+border-radius:15px;
+}
+
+.credit-item h4{
+margin-bottom:10px;
+}
+
+.credit-item a{
+color:#38bdf8;
+text-decoration:none;
+}
+
+.disclaimer{
+margin-top:50px;
+background:rgba(255,255,255,.05);
+padding:25px;
+border-radius:20px;
+line-height:1.8;
+color:#cbd5e1;
+}
+
+.footer{
+margin-top:50px;
+text-align:center;
+color:#94a3b8;
+}
+
+@media(max-width:768px){
+
+header h1{
+font-size:2rem;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<header>
+<h1>📚 Student Resource Hub</h1>
+<p>Curated Placement, Interview, DSA & FAANG Resources</p>
+</header>
+
+<div class="stats">
+
+<div class="stat">
+<h2>6+</h2>
+<p>Repositories</p>
+</div>
+
+<div class="stat">
+<h2>1000+</h2>
+<p>Coding Questions</p>
+</div>
+
+<div class="stat">
+<h2>FAANG</h2>
+<p>Preparation</p>
+</div>
+
+</div>
+
+<div class="search-box">
+<input type="text" id="searchInput" placeholder="Search resources...">
+</div>
+
+<div class="grid" id="resourceGrid">
+
+<!-- FAANG -->
+
+<div class="card">
+<span class="tag">FAANG</span>
+
+<h3>Complete FAANG Preparation</h3>
+
+<p>
+Comprehensive repository covering DSA,
+System Design, Core CS Subjects,
+Interview Preparation and Resume Guidance.
+</p>
+
+<div class="owner">
+👤 Owner: <strong>Akash Singh</strong>
+</div>
+
+<a href="https://github.com/AkashSingh3031/The-Complete-FAANG-Preparation"
+target="_blank"
+class="btn">
+Open Repository
+</a>
+</div>
+
+<!-- Placement -->
+
+<div class="card">
+<span class="tag">Placement</span>
+
+<h3>Placement Preparation</h3>
+
+<p>
+Complete placement preparation notes,
+interview resources, coding questions,
+and Core CS subjects.
+</p>
+
+<div class="owner">
+👤 Owner: <strong>BenGJ10</strong>
+</div>
+
+<a href="https://github.com/BenGJ10/Placement-Preparation"
+target="_blank"
+class="btn">
+Open Repository
+</a>
+</div>
+
+<!-- Snehasish -->
+
+<div class="card">
+<span class="tag">Company Wise</span>
+
+<h3>LeetCode Companywise Interview Questions</h3>
+
+<p>
+Coding interview questions categorized
+by company and interview experiences.
+</p>
+
+<div class="owner">
+👤 Owner: <strong>Snehasish Roy</strong>
+</div>
+
+<a href="https://github.com/snehasishroy/leetcode-companywise-interview-questions"
+target="_blank"
+class="btn">
+Open Repository
+</a>
+</div>
+
+<!-- liquidslr -->
+
+<div class="card">
+<span class="tag">Interview Questions</span>
+
+<h3>Interview Company Wise Problems</h3>
+
+<p>
+Frequently asked coding interview
+questions sorted company-wise.
+</p>
+
+<div class="owner">
+👤 Owner: <strong>liquidslr</strong>
+</div>
+
+<a href="https://github.com/liquidslr/interview-company-wise-problems"
+target="_blank"
+class="btn">
+Open Repository
+</a>
+</div>
+
+<!-- Krishna -->
+
+<div class="card">
+<span class="tag">LeetCode</span>
+
+<h3>LeetCode Questions CompanyWise</h3>
+
+<p>
+Popular coding interview questions
+organized by company and frequency.
+</p>
+
+<div class="owner">
+👤 Owner: <strong>Krishna Dey</strong>
+</div>
+
+<a href="https://github.com/krishnadey30/LeetCode-Questions-CompanyWise"
+target="_blank"
+class="btn">
+Open Repository
+</a>
+</div>
+
+<!-- ADHIL -->
+
+<div class="card">
+<span class="tag">Solutions</span>
+
+<h3>Company Questions & Solutions</h3>
+
+<p>
+Company-specific coding problems
+along with detailed solutions.
+</p>
+
+<div class="owner">
+👤 Owner: <strong>ADHIL48</strong>
+</div>
+
+<a href="https://github.com/ADHIL48/Leetcode-Companys-wise-Question-and-Solution"
+target="_blank"
+class="btn">
+Open Repository
+</a>
+</div>
+
+</div>
+
+<h2 class="section-title">🙏 Repository Credits</h2>
+
+<div class="credits">
+
+<div class="credit-item">
+<h4>Complete FAANG Preparation</h4>
+<p>
+Created by
+<a href="https://github.com/AkashSingh3031" target="_blank">
+Akash Singh
+</a>
+</p>
+</div>
+
+<div class="credit-item">
+<h4>Placement Preparation</h4>
+<p>
+Created by
+<a href="https://github.com/BenGJ10" target="_blank">
+BenGJ10
+</a>
+</p>
+</div>
+
+<div class="credit-item">
+<h4>LeetCode Companywise Interview Questions</h4>
+<p>
+Created by
+<a href="https://github.com/snehasishroy" target="_blank">
+Snehasish Roy
+</a>
+</p>
+</div>
+
+<div class="credit-item">
+<h4>Interview Company Wise Problems</h4>
+<p>
+Created by
+<a href="https://github.com/liquidslr" target="_blank">
+liquidslr
+</a>
+</p>
+</div>
+
+<div class="credit-item">
+<h4>LeetCode Questions CompanyWise</h4>
+<p>
+Created by
+<a href="https://github.com/krishnadey30" target="_blank">
+Krishna Dey
+</a>
+</p>
+</div>
+
+<div class="credit-item">
+<h4>Company Questions & Solutions</h4>
+<p>
+Created by
+<a href="https://github.com/ADHIL48" target="_blank">
+ADHIL48
+</a>
+</p>
+</div>
+
+</div>
+
+<div class="disclaimer">
+
+<h3>📢 Disclaimer</h3>
+
+<p>
+This website is a curated collection of publicly available educational resources.
+I do not own, create, or claim ownership of any repository linked on this website.
+</p>
+
+<p>
+All credits belong to the original repository owners, maintainers, and contributors.
+This website exists solely to help students discover useful learning resources in one place.
+</p>
+
+<p>
+If you are the owner of any resource and would like information updated or removed,
+please contact the website administrator.
+</p>
+
+</div>
+
+<div class="footer">
+<p>
+Made with ❤️ for Students | Resource Collection Portal
+</p>
+</div>
+
+</div>
+
+<script>
+
+const searchInput = document.getElementById('searchInput');
+const cards = document.querySelectorAll('.card');
+
+searchInput.addEventListener('keyup', () => {
+
+let value = searchInput.value.toLowerCase();
+
+cards.forEach(card => {
+
+let text = card.innerText.toLowerCase();
+
+if(text.includes(value)){
+card.style.display = 'block';
+}
+else{
+card.style.display = 'none';
+}
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
